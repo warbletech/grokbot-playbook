@@ -1,4 +1,4 @@
-> Real output from 9 Dec 2026, kept as produced. Check the December FRAKMA line against current repo visibility before reuse (see `docs/open-todos.md`, item 9).
+> Real output from 9 Dec 2026, kept as produced. Check the December FRAKMA line against current repo visibility before reuse (see the note in [Case study 3](../../../../docs/case-studies/03-journey-kit.md#note-on-the-frakma-community-edition)).
 
 # Voice script: "This is not a launch story" (about 2 minutes)
 

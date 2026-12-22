@@ -1,4 +1,4 @@
-# Fact ledger (excerpt from the journey run)
+# Fact table (excerpt from the journey run)
 
 | # | Claim | Source | Status |
 |---|---|---|---|
