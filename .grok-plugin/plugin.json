@@ -1,0 +1,13 @@
+{
+  "name": "grokbot-playbook",
+  "version": "0.1.0",
+  "description": "Warble Cloud's Grok Bot playbook: verified-facts research and script writing from GitHub history, plus script-driven vertical YouTube Shorts with ElevenLabs voiceover, captions, and owner approval.",
+  "author": {
+    "name": "Warble Cloud",
+    "url": "https://github.com/warbletech"
+  },
+  "homepage": "https://github.com/warbletech/grokbot-playbook",
+  "repository": "https://github.com/warbletech/grokbot-playbook",
+  "license": "Apache-2.0",
+  "keywords": ["grokbot-playbook", "warble cloud", "warble grok bot", "research", "youtube-shorts", "elevenlabs"]
+}
