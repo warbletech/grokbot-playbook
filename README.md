@@ -8,10 +8,25 @@ How Warble Cloud uses Grok Bot to do real work: three case studies from projects
 
 | Path | What it is |
 |---|---|
+| [`.grok-plugin/plugin.json`](.grok-plugin/plugin.json) | Grok plugin manifest (`name`, `version`, `description`, `author`, `homepage`, `repository`, `license`, `keywords`) |
+| [`skills/research-script-analyzer/`](skills/research-script-analyzer/) | Marketplace skill: research and script analyzer, with `SKILL.md` and `scripts/` |
+| [`skills/youtube-shorts-elevenlabs/`](skills/youtube-shorts-elevenlabs/) | Marketplace skill: script-driven YouTube Shorts with ElevenLabs, with `SKILL.md` and `scripts/` |
 | [`docs/case-studies/`](docs/case-studies/) | Three case studies (below) |
 | [`templates/research-script-analyzer/`](templates/research-script-analyzer/) | **Template A**: research and script analyzer for repo-based, code-driven development |
 | [`templates/youtube-shorts-elevenlabs/`](templates/youtube-shorts-elevenlabs/) | **Template B**: script-driven YouTube Shorts with ElevenLabs |
 | [`media/`](media/) | The journey carousel PDF and a contact sheet |
+
+## Grok Marketplace plugin
+
+This repo is packaged as a Grok plugin so `xai-org/plugin-marketplace` can index it from a remote URL pinned to a commit SHA.
+
+| Component | Path |
+|---|---|
+| Manifest | [`.grok-plugin/plugin.json`](.grok-plugin/plugin.json) |
+| Skill: research and script analyzer | [`skills/research-script-analyzer/SKILL.md`](skills/research-script-analyzer/SKILL.md) |
+| Skill: YouTube Shorts with ElevenLabs | [`skills/youtube-shorts-elevenlabs/SKILL.md`](skills/youtube-shorts-elevenlabs/SKILL.md) |
+
+The marketplace generator `scripts/generate-plugin-index.py` discovers both skills from the conventional `skills/` directory. The original `templates/` folders stay in place, with `prompt.md`, `examples/`, and `README.md`, so existing links in this README and in the case studies keep working.
 
 ## Case studies
 
